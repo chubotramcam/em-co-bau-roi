@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bầu Cua Tôm Cá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bầu Cua Tôm Cá</h1>
+        
+        <div class="stats">
+            <p>Tiền của bạn: <span id="balance">1000</span>$</p>
+        </div>
+
+        <div class="betting-board">
+            <div class="bet-item" data-id="0">
+                <div class="icon">🦌</div>
+                <div class="name">Nai</div>
+                <div class="bet-amount">0</div>
+            </div>
+            <div class="bet-item" data-id="1">
+                <div class="icon">🍐</div>
+                <div class="name">Bầu</div>
+                <div class="bet-amount">0</div>
+            </div>
+            <div class="bet-item" data-id="2">
+                <div class="icon">🐓</div>
+                <div class="name">Gà</div>
+                <div class="bet-amount">0</div>
+            </div>
+            <div class="bet-item" data-id="3">
+                <div class="icon">🐟</div>
+                <div class="name">Cá</div>
+                <div class="bet-amount">0</div>
+            </div>
+            <div class="bet-item" data-id="4">
+                <div class="icon">🦀</div>
+                <div class="name">Cua</div>
+                <div class="bet-amount">0</div>
+            </div>
+            <div class="bet-item" data-id="5">
+                <div class="icon">🦐</div>
+                <div class="name">Tôm</div>
+                <div class="bet-amount">0</div>
+            </div>
+        </div>
+
+        <div class="dice-area">
+            <div class="dice" id="dice-1">?</div>
+            <div class="dice" id="dice-2">?</div>
+            <div class="dice" id="dice-3">?</div>
+        </div>
+
+        <div class="controls">
+            <button id="roll-btn">Lắc</button>
+            <button id="reset-bet-btn">Xóa cược</button>
+        </div>
+
+        <div id="result-message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
